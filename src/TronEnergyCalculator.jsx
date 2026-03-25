@@ -205,6 +205,25 @@ export default function TronEnergySavingsCalculator() {
           </div>
         </Card>
       </div>
+
+      <div className="mt-6">
+        <Card>
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div className="text-sm text-gray-700">
+              Want to use the TRON Energy Saving System for your business?
+            </div>
+            <a
+              href="https://www.finassets.io/en/contact/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-2xl px-5 py-3 text-sm font-semibold text-white shadow-sm"
+              style={{ backgroundColor: ORANGE }}
+            >
+              Contact us
+            </a>
+          </div>
+        </Card>
+      </div>
     </div>
   );
 }
